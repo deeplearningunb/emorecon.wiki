@@ -13,7 +13,7 @@
 
 [Face recognition and deep learning](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
 
-[Emotion recognition](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
+[Emotion recognition](http://www.paulvangent.com/2016/04/01/emotion-recognition-with-python-opencv-and-a-face-dataset/)
 
 # Facial actions
 [Automated Detection of Facial Expressions](https://www.affectiva.com/wp-content/uploads/2017/03/From_Dials_to_Facial_Coding_Automated_Detection_of_Spontaneous_Facial_Expressions_fo.pdf)
